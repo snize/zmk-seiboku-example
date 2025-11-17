@@ -9,8 +9,8 @@
 
         default_layer {
             bindings = <
-                &bt BT_CLR &bt BT_SEL 0
-                &mkp LCLK &mkp RCLK
+                &kp N3 &kp N4
+                &kp N1 &kp N2
             >;
         };
     };
